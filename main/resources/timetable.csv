@@ -1,0 +1,72 @@
+
+==== SECTION S1 ====
+Day,Slot,Course,Faculty,Room
+
+Mon
+Mon,3,25SC1101,Dr. Arpit,C103
+
+Tue
+Tue,0,25SC1102,Dr. Rahul,C103
+Tue,3,25DM1102,Dr. Bhoot,C105
+Tue,5,25UC1203,Dr. Nikhi,C106
+
+Thu
+Thu,5,25UC1202,Dr. Bhim,C108
+
+==== SECTION S2 ====
+Day,Slot,Course,Faculty,Room
+
+Mon
+Mon,2,25UC1203,Dr. Doom,C108
+
+Wed
+Wed,0,25UC1202,Dr. MightyRaju,C109
+Wed,2,25SC1102,Dr. Aryan,C104
+
+Thu
+Thu,0,25DM1102,Dr. Hathi,C105
+Thu,1,25SC1101,Dr. Mohanm,C104
+
+==== SECTION S3 ====
+Day,Slot,Course,Faculty,Room
+
+Tue
+Tue,1,25UC1202,Dr. Ramu,C101
+Tue,2,25UC1203,Dr. Hulk,C101
+
+Wed
+Wed,1,25SC1102,Dr. Lohith,C103
+
+Fri
+Fri,0,25SC1101,Dr. Jai,C103
+Fri,2,25DM1102,Dr. Jhataka,C103
+
+==== SECTION S4 ====
+Day,Slot,Course,Faculty,Room
+
+Mon
+Mon,0,25DM1102,Dr. Bhoot,C101
+Mon,1,25SC1101,Dr. Arpit,C109
+
+Wed
+Wed,4,25SC1102,Dr. Rahul,C107
+
+Fri
+Fri,1,25UC1202,Dr. Bhim,C110
+Fri,5,25UC1203,Dr. Nikhi,C108
+
+==== SECTION S5 ====
+Day,Slot,Course,Faculty,Room
+
+Mon
+Mon,4,25UC1202,Dr. MightyRaju,C108
+Mon,5,25DM1102,Dr. Hathi,C107
+
+Tue
+Tue,4,25SC1102,Dr. Aryan,C103
+
+Wed
+Wed,5,25UC1203,Dr. Doom,C103
+
+Thu
+Thu,2,25SC1101,Dr. Mohanm,C102
